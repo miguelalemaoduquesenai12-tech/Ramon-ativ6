@@ -53,6 +53,14 @@
                                 <li class="list-group-item"><strong>Inteligencia:</strong> {{ $card->intelligence }}</li>
                                 <li class="list-group-item"><strong>Raridade:</strong> {{ $card->rarity }}</li>
                             </ul>
+                            <div class="d-flex justify-content-around mt-3">
+                                <a href="{{ route('cards.edit', $card->id) }}" class="btn btn-warning">Editar</a>
+                                <form action="{{ route('cards.destroy', $card->id) }}" method="POST" onsubmit="return confirm('Voce tem certeza que quer deletar essa carta?');">
+                                    @csrf
+                                    @method('DELETE')
+                                    <button type="submit" class="btn btn-danger">Deletar</button>
+                                </form>
+                            </div>
                         </div>
                     </div>
                 @endforeach

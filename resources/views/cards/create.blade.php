@@ -51,7 +51,7 @@
                         <input type="number" class="form-control" id="speed" name="speed" value="{{ old('speed') }}" required>
                     </div>
                     <div class="mb-3">
-                        <label for="intelligence" class="form-label">Rariadde</label>
+                        <label for="intelligence" class="form-label">Inteligencia</label>
                         <input type="number" class="form-control" id="intelligence" name="intelligence" value="{{ old('intelligence') }}" required>
                     </div>
                     <div class="mb-3">
@@ -63,7 +63,7 @@
                 </form>
             </div>
             <div class="col-md-6">
-                <h4>Image Preview</h4>
+                <h4>IComo esta a imagem</h4>
                 <img id="image-preview" src="https://via.placeholder.com/300x400.png?text=Image+Preview" alt="Image Preview" class="img-fluid rounded">
             </div>
         </div>
